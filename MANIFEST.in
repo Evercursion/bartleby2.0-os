@@ -1,0 +1,6 @@
+include LICENSE
+include NOTICE
+include README.md
+include requirements.txt
+recursive-include artifacts/bartleby-2.0 *.json *.md *.safetensors
+recursive-include tests *.py

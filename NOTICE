@@ -1,0 +1,23 @@
+bartleby-2.0
+Copyright 2026 GaiaLogic, Unipessoal Lda.
+
+This product includes software and trained `bartleby-2.0` neural decision heads,
+QLoRA adapter weights, and post-hoc temperature calibrators (`artifacts/bartleby-2.0/`)
+developed by GaiaLogic, Unipessoal Lda., licensed under the Apache License,
+Version 2.0 (see LICENSE).
+
+Upstream Predecessor Architecture:
+- bartleby-os (`bartleby-1.2`)
+  Repository: https://github.com/Evercursion/bartleby-os
+  Copyright 2026 GaiaLogic, Unipessoal Lda.
+  Licensed under the Apache License, Version 2.0.
+
+================================================================================
+Third-Party Pretrained Base Model Notice
+================================================================================
+
+1. Pretrained Base Transformer Backbone (downloaded on demand via `bartleby download`):
+   - Qwen/Qwen3-4B
+     Copyright 2025 Alibaba Cloud / Qwen Team.
+     Licensed under the Apache License, Version 2.0.
+     Source: https://huggingface.co/Qwen/Qwen3-4B

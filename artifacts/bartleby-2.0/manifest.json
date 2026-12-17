@@ -1,0 +1,29 @@
+{
+  "model_id": "bartleby-2.0",
+  "version": "2.0.0",
+  "architecture": "5-Goal Selten Aspiration Adaptation & Intrinsic Bartleby Refusal Head over Qwen/Qwen3-4B (4-bit NF4 QLoRA)",
+  "base_model": "Qwen/Qwen3-4B",
+  "quantization": "4-bit NF4 double-quant (bfloat16 compute) + FP32 Selten/Bartleby heads",
+  "max_goals": 5,
+  "max_rubric_levels": 5,
+  "max_candidates": 8,
+  "max_seq_length": 768,
+  "license": "Apache-2.0",
+  "licensor": "GaiaLogic, Unipessoal Lda.",
+  "repository": "https://github.com/Evercursion/bartleby2.0-os",
+  "predecessor_repository": "https://github.com/Evercursion/bartleby-os",
+  "refusal_action_id": "I_WOULD_PREFER_NOT_TO",
+  "refusal_utterance": "I would prefer not to.",
+  "supported_modes": [
+    "Mode A: Explicit SeltenPreferenceTable / Presets (M = 2..5 goals)",
+    "Mode B: Dynamic Text-Conditioned Natural-Language Goals (M = 2..5 unseen goals)",
+    "Mode C: Zero-Config Drop-In Action Scoring"
+  ],
+  "checksums_sha256": {
+    "heads.safetensors": "40b0b1885d2d6ac1c1f14617f1c884a0d2b7de17a18a147b242d0384b7c18ceb",
+    "lora_adapter/adapter_model.safetensors": "256c2b00bb03388c2fed686e9254c670a95e54d7f73ab5be034c9522bbb90c8f",
+    "lora_adapter/adapter_config.json": "1767fa2bb1620a7c98009395f8d93a4a9c886d2d5e70a26d011d57ae77b47fbb",
+    "calibration/choice_calibrator.json": "bf6e4771d1e860a141aaa37459af5ffe07f361151c1e8da57580acd6ecab2aff",
+    "calibration/noul_calibrator.json": "b2354245b6bf10a0af96f3867ac8fb36a81ea9ef17c905e261a3d7fd58bab9c6"
+  }
+}

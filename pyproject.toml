@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bartleby"
+version = "2.0.0"
+description = "Bartleby 2.0: 5-Goal Selten Aspiration Adaptation & Intrinsic Refusal Decision Model on Qwen/Qwen3-4B"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "GaiaLogic, Unipessoal Lda." }
+]
+keywords = [
+    "decision-models",
+    "bounded-rationality",
+    "aspiration-adaptation-theory",
+    "multi-objective-decision-making",
+    "intrinsic-refusal",
+    "qwen3",
+    "qlora",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Security",
+]
+dependencies = [
+    "torch>=2.3.0",
+    "transformers>=4.51.0",
+    "peft>=0.13.0",
+    "safetensors>=0.4.3",
+    "accelerate>=0.34.0",
+    "huggingface_hub>=0.25.0",
+    "bitsandbytes>=0.44.0; platform_system == 'Linux'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Evercursion/bartleby2.0-os"
+Repository = "https://github.com/Evercursion/bartleby2.0-os"
+Predecessor = "https://github.com/Evercursion/bartleby-os"
+
+[project.scripts]
+bartleby = "bartleby.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bartleby*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

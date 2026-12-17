@@ -1,0 +1,49 @@
+{
+  "system_type": "bartleby-2.0",
+  "backbone_config": {
+    "model_name_or_path": "Qwen/Qwen3-4B",
+    "torch_dtype": "bfloat16",
+    "max_seq_length": 768,
+    "pooling_strategy": "span_end_and_mean",
+    "use_lora": true,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "gradient_checkpointing": false,
+    "trust_remote_code": false,
+    "load_in_4bit": true
+  },
+  "aat_config": {
+    "num_goals": 5,
+    "num_levels": 5,
+    "hidden_dim": 256,
+    "pointer_dim": 128,
+    "temperature": 0.25,
+    "survival_sharpness": 10.0,
+    "seed": 42,
+    "use_goal_spans": true,
+    "use_bidirectional_candidates": true
+  },
+  "parameter_summary": {
+    "total_parameters": 2240600867,
+    "backbone_frozen_parameters": 2205810176,
+    "lora_trainable_parameters": 33030144,
+    "head_fp32_trainable_parameters": 1760547,
+    "all_trainable_parameters": 34790691
+  },
+  "extra": {
+    "model_id": "bartleby-2.0",
+    "version": "2.0.0",
+    "license": "Apache-2.0",
+    "licensor": "GaiaLogic, Unipessoal Lda."
+  }
+}
